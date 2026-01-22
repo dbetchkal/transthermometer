@@ -1,0 +1,7 @@
+# python virtual environments
+.env/
+.venv/
+
+# python stuff nobody needs in their repo
+__pycache__/
+*.pyc

@@ -1,0 +1,10 @@
+[project]
+name = "transthermometer-api"
+version = "0.1.0"
+description = "FastAPI + sqlite API for transec thermometer joy"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.128.0",
+    "numpy>=2.4.1",
+]

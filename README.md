@@ -15,3 +15,10 @@ Goals:
 >Robust packaging/attachment, 12V cigar-plug adaptive power, re-buildable/resilient wiring through hatch seal. <br>
 
 >Engaging fun / co-builds / revealing neat things about the atmospheric boundary layer when mountains are a factor / upscaling with [NOAA's High-Resolution Rapid Refresh model](https://github.com/blaylockbk/Herbie)?
+
+# requirements
+## Transthermoment API
+- python 3.13
+- sqlite3
+- python `uv` for package/dependency control [Install uv](https://docs.astral.sh/uv/getting-started/installation/)
+See `transthermometer_api/README.md` for `uv` installation instructions

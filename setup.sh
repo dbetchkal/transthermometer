@@ -3,8 +3,7 @@
 
 echo "This is the installer script for apt (Debian,Ubuntu) based platforms. Happy hunting!"
 
-echo "curling uv install script"
-curl -LsSf https://astral.sh/uv/install.sh | sh
+# curl -LsSf https://astral.sh/uv/install.sh | sh
 
 
 echo "Running uv: $(uv --version)"
